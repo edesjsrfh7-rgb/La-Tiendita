@@ -1,0 +1,121 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f5efe6;
+  background-image: radial-gradient(#d8c7b2 1px, transparent 1px);
+  background-size: 18px 18px;
+  color: #3a2c22;
+}
+
+.logo-cursiva {
+  font-family: "Pacifico", cursive;
+  color: #6b4423;
+}
+
+.barra-nav {
+  background-color: #eadbc8;
+}
+
+.hero-tierra {
+  background-color: #efe5d8;
+  border-bottom: 1px solid #d5c3ad;
+}
+
+.seccion-suave {
+  background-color: #ece1d2;
+}
+
+.btn-tierra {
+  background-color: #a45a3d;
+  border-color: #a45a3d;
+  color: #fff;
+}
+
+.btn-tierra:hover {
+  background-color: #7d412a;
+  border-color: #7d412a;
+  color: #fff;
+}
+
+.card-prod {
+  background-color: #fffdf9;
+  border: 1px solid #d8c7b2;
+  border-radius: 10px;
+  padding: 15px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-prod:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(58, 44, 34, 0.12);
+}
+
+.img-caja {
+  height: 110px;
+  background-color: #f3e8d8;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.btn-arriba {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #a45a3d;
+  color: #fff;
+  text-decoration: none;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.btn-arriba.mostrar {
+  display: flex;
+}
+
+footer a {
+  color: #6b4423;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Modo noche */
+body.noche {
+  background-color: #1c1612;
+  background-image: none;
+  color: #efe5d8;
+}
+
+body.noche .barra-nav,
+body.noche .hero-tierra,
+body.noche .seccion-suave,
+body.noche .modal-content {
+  background-color: #29201a;
+  color: #efe5d8;
+}
+
+body.noche .card-prod {
+  background-color: #332821;
+  border-color: #4c3c32;
+  color: #efe5d8;
+}
+
+body.noche .img-caja {
+  background-color: #241c17;
+}
+
+body.noche .logo-cursiva,
+body.noche footer a {
+  color: #e0a97d;
+}
